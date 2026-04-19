@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emerging Careers</title>
+
+<style>
+     body {
+            /* header */
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background-color: #ffffff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+             position: fixed;   /* Makes it stay on top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links li {
+            display: inline;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #2563eb;
+        }
+
+        .btn {
+            background-color: #2563eb;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+        /* footer */
+*{
+         margin:0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.footer {
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    color: #fff;
+    padding: 60px 20px 30px;
+    text-align: center;
+}
+
+.footer h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #cbd5e1;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+}
+
+/* Footer Links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.footer-links div h3 {
+    margin-bottom: 15px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+    text-decoration: none;
+    color: #cbd5e1;
+    transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+    color: #3b82f6;
+}
+
+/* Social Icons */
+.social-icons {
+    margin-bottom: 30px;
+}
+
+.social-icons a {
+    margin: 0 15px;
+    font-size: 22px;
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #3b82f6;
+    transform: scale(1.2);
+}
+
+/* Bottom Line */
+.footer-bottom {
+    border-top: 1px solid #334155;
+    padding-top: 15px;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-links {
+        gap: 40px;
+    }
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background-color: white ;
+}
+
+/* Hero Section */
+    .hero-section {
+    padding: 80px 0;
+    background-image: url(https://cdn.vectorstock.com/i/1000v/46/51/business-man-career-development-cartoon-vector-32314651.jpg);
+    background-size: 99%;         /* cover the entire area */
+    background-position: center;     /* center the image */
+    background-repeat: no-repeat;    /* no repeating */
+    background-attachment: fixed;    /* optional for parallax effect */
+    color: #fff;
+     filter: blur(0px);
+
+
+    }
+
+/* Container */
+.container{
+    max-width:1200px;
+    margin:0 auto;
+    padding:0 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Left Side */
+.hero-left{
+    flex:1;
+    max-width:600px;
+}
+
+.tag{
+    display:inline-block;
+    background:#e3edff;
+    color:#3b6ef5;
+    padding:8px 18px;
+    border-radius:20px;
+    font-size:14px;
+    margin-bottom:25px;
+}
+
+.hero-left h1{
+    font-size:52px;
+    font-weight:700;
+    line-height:1.2;
+    color:black;
+}
+
+.hero-left h1 span{
+    color:black;
+}
+
+.hero-left p{
+    margin-top:20px;
+    color:white;
+    font-size:18px;
+    line-height:1.6;
+}
+
+/* Stats */
+.stats{
+    display:flex;
+    gap:80px;
+    margin-top:40px;
+}
+
+.stat h2{
+    font-size:40px;
+    color:white;
+}
+
+.stat p{
+    font-size:14px;
+    color:white;
+    margin-top:5px;
+}
+
+/* Buttons */
+.buttons{
+    margin-top:40px;
+}
+
+.btn-primary{
+    background:#2f5de0;
+    color:white;
+    padding:14px 28px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    margin-right:15px;
+}
+
+.btn-secondary{
+    background:white;
+    color:#2f5de0;
+    padding:14px 28px;
+    border:2px solid #2f5de0;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* Right Side Cards */
+.hero-right{
+    flex:1;
+    position:relative;
+    height:350px;
+}
+
+.card{
+    width:200px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    text-align:center;
+    position:absolute;
+}
+
+.card h3{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.salary{
+    color:green;
+    margin-top:8px;
+    font-weight:600;
+}
+
+/* Card Positions */
+.card1{
+    top:0;
+    left:50px;
+}
+
+.card2{
+    top:100px;
+    left:220px;
+}
+
+.card3{
+    top:30px;
+    left:380px;
+}
+
+/* Responsive */
+@media(max-width:992px){
+    .container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-right{
+        margin-top:60px;
+        height:auto;
+        position:static;
+    }
+
+    .card{
+        position:relative;
+        margin:20px auto;
+    }
+}
+/* problem page */
+.problem-container{
+    height:700px;
+    padding-top: 10px;
+    align-items: center;
+}
+.center-heading {
+    text-align: center;
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.center-subheading {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+    color: #666;
+}
+
+.spacer {
+    height: 20px;
+}
+/* Card Row */
+.card-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Card */
+.problem-card {
+    background: white;
+    width: 320px;
+    padding: 40px 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+.problem-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Icon */
+.icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+/* Card Title */
+.problem-card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #1f2937;
+}
+
+/* Card Text */
+.problem-card p {
+    font-size: 15px;
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+/* Responsive (Mobile) */
+@media (max-width: 900px) {
+    .card-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+.problem-card h3 a {
+    color: black;          /* Default color */
+    text-decoration: none; /* Remove underline */
+    transition: 0.3s ease; /* Smooth color change */
+}
+
+.problem-card h3 a:hover {
+    color: blue;           /* On hover */
+}
+
+.problem-card h3 a:visited {
+    color: black;          /* Keep visited links black */
+}
+
+.problem-card h3 a:active {
+    color: blue;           /* When clicking */
+}
+.center-heading a {
+    color: black;          /* Default color */
+    text-decoration: none; /* Remove underline */
+    transition: color 0.3s ease;
+}
+
+.center-heading a:hover {
+    color: blue;           /* On hover */
+}
+
+.center-heading a:visited {
+    color: black;          /* Keep it black after visiting */
+}
+
+.center-heading a:active {
+    color: blue;           /* While clicking */
+}
+
+
+
+/* career portion */
+/* ===== Emerging Careers Section ===== */
+.career-link {
+    color: inherit;           /* Same color as normal text */
+    text-decoration: none;    /* Removes underline */
+}
+
+.career-link:active {
+    color: blue;                /* Color changes when clicked */
+}
+.ec-section {
+    padding: 70px 8%;
+    background: #f7f8fc;
+}
+
+.ec-container {
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.ec-title {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.ec-subtitle {
+    color: #666;
+    margin-bottom: 50px;
+}
+
+.ec-card-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    column-gap: 30px;
+    row-gap: 60px;
+}
+
+.ec-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    text-align: left;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.ec-card:hover {
+    transform: translateY(-8px);
+}
+
+.ec-tag {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    background: #d1fae5;
+    color: #065f46;
+    padding: 5px 12px;
+    font-size: 12px;
+    border-radius: 20px;
+}
+
+.ec-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.ec-card-title {
+    margin-bottom: 10px;
+}
+
+.ec-card-desc {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.ec-salary {
+    color: #16a34a;
+    margin-bottom: 15px;
+}
+
+.ec-skills span {
+    display: inline-block;
+    background: #f1f1f1;
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 20px;
+    margin-right: 8px;
+}
+/* ===== Stats Section ===== */
+
+.ec-stats-section {
+    background: linear-gradient(135deg, #2d5bdb, #3b82f6);
+    padding: 60px 8%;
+    color: white;
+}
+
+.ec-stats-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    text-align: center;
+    gap: 20px;
+    
+}
+
+.ec-stat-box h2 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.ec-stat-box p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+/* solution portion */
+.solution-section {
+    padding: 80px 20px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Heading */
+.solution-title {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.solution-subtitle {
+    color: grey;
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+
+/* Steps Layout */
+.steps-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Each Card */
+.step {
+    width: 220px;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.step:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Number Circle */
+.step-number {
+    width: 50px;
+    height: 50px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px auto;
+    font-size: 18px;
+}
+
+/* Text */
+.step h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.step p {
+    color: grey;
+    font-size: 14px;
+}
+/* Default link style */
+.solution-section h1 a,
+.solution-section h3 a {
+    color: black;
+    text-decoration: none; /* optional: removes underline */
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.solution-section h1 a:hover,
+.solution-section h3 a:hover {
+    color: #2563eb; /* blue */
+}
+
+  /* about portion */
+.about-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #f7f8fc;
+    margin-bottom: 40px;
+    
+}
+
+.about-card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.about-card h1 {
+    font-size: 1.8em;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.about-card p {
+    font-size: 1em;
+    color: #666666;
+    margin-bottom: 30px;
+}
+
+.about-btn {
+    background-color: #007bff;
+    color: #ffffff;
+    font-size: 1em;
+    font-weight: 500;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.about-btn:hover {
+    background-color: #0056b3;
+}
+/* Floating Button */
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Toggle Button */
+.ai-chat-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+.ai-chat-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* chatbot */
+
+
+</style>
+</head>
+
+<body>
+    <!-- part of header -->
+    <nav class="navbar">
+        <div class="logo">🔎 Emerging Careers</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#problem">The Problem</a></li>
+            <li><a href="#careers">Careers</a></li>
+            <li><a href="#solution">Solution</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+
+        <a href="#solution" class="btn">Get Started</a>
+    </nav>
+
+<section class="hero-section " id="home">
+    <div class="container" style="margin-top: 70px;">
+
+        <!-- Left Content -->
+        <div class="hero-left">
+
+            <div class="tag">Emerging Career Awareness</div>
+
+            <h1>
+                New Careers Are Here <br>
+                <span>But Do You Know Them?</span>
+            </h1>
+
+            <p>
+                90% of students don't know about high-demand jobs in AI,
+                Data Science, and Digital fields. Discover careers that
+                didn't exist 5 years ago.
+            </p>
+
+            <div class="stats">
+                <div class="stat">
+                    <h2>85%</h2>
+                    <p>Jobs in 2030 don't exist today</p>
+                </div>
+                <div class="stat">
+                    <h2>60%</h2>
+                    <p>Students feel career confusion</p>
+                </div>
+            </div>
+
+            <div class="buttons">
+                <button class="btn-primary">Explore New Careers</button>
+                <button class="btn-secondary">Learn More</button>
+            </div>
+
+        </div>
+
+        <!-- Right Cards -->
+        <div class="hero-right">
+
+            <div class="card card1">
+                <div style="font-size:40px;">🤖</div>
+                <h3><a href="AIengineer.html" class="career-link">AI Engineer</a></h3>
+                <div class="salary">₹12-20 LPA</div>
+            </div>
+
+            <div class="card card2">
+                <div style="font-size:40px;">🌐</div>
+                <h3><a href="uxdesigner.html" class="career-link">UX Designer</a></h3>
+                <div class="salary">₹8-15 LPA</div>
+            </div>
+
+            <div class="card card3">
+                <div style="font-size:40px;">📊</div>
+                <h3><a href="datascientist.html" class="career-link">Data Scientist</a></h3>
+                <div class="salary">₹10-18 LPA</div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- problem page -->
+<div class="problem-container" ID="PROBLEM1">
+<div class="heading problem " id="problem">
+    <br><h1 class="center-heading" style="margin-top: 70px;"><a href="problem.html">Why Students Miss Great Opportunities</a></h1>
+</div>
+<div class="paragraph problem">
+    <br><p class="center-subheading">The gap between education and emerging job market</p>
+</div>
+<div class="spacer"></div>
+<br><br><div class="card-wrapper">
+
+            <div class="problem-card">
+                <div class="icon">🏫</div>
+                <h3> <a href="problem.html#outdated">Outdated Education</a></h3>
+                <p>
+                    Schools and colleges still focus on traditional careers
+                    while new digital jobs emerge every year.
+                </p>
+            </div>
+            <div class="problem-card">
+                <div class="icon">💡</div>
+                <h3> <a href="problem.html#lack of awareness">Lack of Awareness</a></h3>
+                <p>
+                    Most students don't know about high-growth fields like AI,
+                    blockchain, or digital marketing.
+                </p>
+            </div>
+
+            <div class="problem-card">
+                <div class="icon">🎯</div>
+                <h3><a href="problem.html#no clear path">No Clear Path</a></h3>
+                <p>
+                    Even when interested, students don't know how to start
+                    or what skills to learn.
+                </p>
+            </div>
+<div class="problem-card">
+                <div class="icon">🔗</div>
+                <h3><a href="problem.html#limited connections" >Limited Connections</a></h3>
+                <p>
+                    No access to professionals working in these new and emerging fields.
+                </p>
+            </div>
+        </div>
+        </div>
+
+        <!-- career portion -->
+
+<section class="ec-section " id="careers">
+
+    <div class="ec-container" style="margin-top: 40px;">
+
+        <h1 class="ec-title" style="margin-top: 30px;">High-Demand Careers You Should Know</h1>
+        <p class="ec-subtitle">
+            Discover jobs with great growth and salary potential
+        </p>
+            <!-- First 3 Cards -->
+             <div class="ec-card-wrapper">
+
+            <!-- Card 1 -->
+            <div class="ec-card">
+                <span class="ec-tag">High Growth</span>
+                <div class="ec-icon">🤖</div>
+                <h3 class="ec-card-title"><a href="AIengineer.html" class="career-link">AI Engineer</a></h3>
+                <p class="ec-card-desc">
+                    Build intelligent systems and machine learning models
+                </p>
+                <h4 class="ec-salary">₹12-25 LPA</h4>
+                <div class="ec-skills">
+                    <span>Python</span>
+                    <span>ML</span>
+                    <span>TensorFlow</span>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="ec-card">
+                <span class="ec-tag">High Demand</span>
+                <div class="ec-icon">📊</div>
+                <h3 class="ec-card-title"><a href="datascientist.html" class="career-link">Data Scientist</a></h3>
+                <p class="ec-card-desc">
+                    Analyze data to find patterns and business insights
+                </p>
+                <h4 class="ec-salary">₹10-20 LPA</h4>
+                <div class="ec-skills">
+                    <span>Python</span>
+                    <span>SQL</span>
+                    <span>Statistics</span>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="ec-card">
+                <span class="ec-tag">Creative</span>
+                <div class="ec-icon">🌍</div>
+                <h3 class="ec-card-title"><a href="uxdesigner.html" class="career-link">UX Designer</a></h3>
+                <p class="ec-card-desc">
+                    Design user-friendly apps and websites
+                </p>
+                <h4 class="ec-salary">₹8-18 LPA</h4>
+                <div class="ec-skills">
+                    <span>Figma</span>
+                    <span>UI/UX</span>
+                    <span>Research</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Second Row -->
+        <div class="ec-card-wrapper ec-second-row">
+            <!-- Next 3 Cards -->
+             <!-- Cloud Engineer -->
+    <div class="ec-card" style="margin-top: 30px;">
+        <span class="ec-tag">Future Proof</span>
+        <div class="ec-icon">☁️</div>
+        <h3 class="ec-card-title"><a href="cloudengineer.html" class="career-link">Cloud Engineer</a></h3>
+        <p class="ec-card-desc">
+            Manage and deploy cloud infrastructure
+        </p>
+        <h4 class="ec-salary">₹9-16 LPA</h4>
+        <div class="ec-skills">
+            <span>AWS</span>
+            <span>Azure</span>
+            <span>DevOps</span>
+        </div>
+    </div>
+
+    <!-- Cybersecurity -->
+    <div class="ec-card" style="margin-top: 30px;">
+        <span class="ec-tag">Secure</span>
+        <div class="ec-icon">🔒</div>
+        <h3 class="ec-card-title"><a href="cybersecurity.html" class="career-link">Cybersecurity</a></h3>
+        <p class="ec-card-desc">
+            Protect systems from hackers and threats
+        </p>
+        <h4 class="ec-salary">₹10-22 LPA</h4>
+        <div class="ec-skills">
+            <span>Security</span>
+            <span>Networking</span>
+            <span>Ethical Hacking</span>
+        </div>
+    </div>
+
+    <!-- Digital Marketer -->
+    <div class="ec-card" style="margin-top: 30px;">
+        <span class="ec-tag">Digital</span>
+        <div class="ec-icon">📱</div>
+        <h3 class="ec-card-title"><a href="digitalmarketer.html" class="career-link">Digital Marketer</a></h3>
+        <p class="ec-card-desc">
+            Promote brands through online channels
+        </p>
+        <h4 class="ec-salary">₹6-15 LPA</h4>
+        <div class="ec-skills">
+            <span>SEO</span>
+            <span>Social Media</span>
+            <span>Analytics</span>
+        </div>
+    </div>
+
+    <!-- third row -->
+     <!-- Card 1 -->
+            <div class="ec-card">
+                <span class="ec-tag">High Growth</span>
+                <div class="ec-icon">🗄️</div>
+                <h3 class="ec-card-title"><a href="databaseadministator.html" class="career-link">Database Administrator</a></h3>
+                <p class="ec-card-desc">
+                    Manage databases to store, secure and retrieve data efficiently
+                </p>
+                <h4 class="ec-salary">₹8-18 LPA</h4>
+                <div class="ec-skills">
+                    <span>SQL</span>
+                    <span>MySQL</span>
+                    <span>Oracle</span>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="ec-card">
+                <span class="ec-tag">High Demand</span>
+                <div class="ec-icon">💻</div>
+                <h3 class="ec-card-title"><a href="softwareengineer.html" class="career-link">Software Engineer</a></h3>
+                <p class="ec-card-desc">
+                    Design, develop and maintain software applications and systems
+                </p>
+                <h4 class="ec-salary">₹6-20 LPA</h4>
+                <div class="ec-skills">
+                    <span>Java</span>
+                    <span>C++</span>
+                    <span>Data Structures</span>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="ec-card">
+                <span class="ec-tag">Creative</span>
+                <div class="ec-icon">🎮</div>
+                <h3 class="ec-card-title"><a href="gamedeveloper.html" class="career-link">Game Developer</a></h3>
+                <p class="ec-card-desc">
+                  Create interactive video games for PC, mobile and consoles
+                </p>
+                <h4 class="ec-salary">₹6-15 LPA</h4>
+                <div class="ec-skills">
+                    <span>Unity</span>
+                    <span>Unreal Engine</span>
+                    <span>C#</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- fourth Row -->
+        <div class="ec-card-wrapper ec-second-row">
+            <!-- Next 3 Cards -->
+             <!-- Cloud Engineer -->
+    <div class="ec-card" style="margin-top: 30px;">
+        <span class="ec-tag">High Growth</span>
+        <div class="ec-icon">🌐</div>
+        <h3 class="ec-card-title"><a href="webdeveloper.html" class="career-link">Web Developer</a></h3>
+        <p class="ec-card-desc">
+            Build and maintain websites and web applications
+        </p>
+        <h4 class="ec-salary">₹5-15 LPA</h4>
+        <div class="ec-skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+        </div>
+    </div>
+
+    <!-- Cybersecurity -->
+    <div class="ec-card" style="margin-top: 30px;">
+        <span class="ec-tag">High Growth</span>
+        <div class="ec-icon">📡</div>
+        <h3 class="ec-card-title"><a href="iotengineer.html" class="career-link">IoT Engineer</a></h3>
+        <p class="ec-card-desc">
+            Develop smart connected devices using sensors and embedded systems
+        </p>
+        <h4 class="ec-salary">₹7-18 LPA</h4>
+        <div class="ec-skills">
+            <span>Networking</span>
+            <span>Arduino</span>
+            <span>Embedded C</span>
+        </div>
+    </div>
+
+    <!-- Digital Marketer -->
+    <div class="ec-card" style="margin-top: 30px;">
+        <span class="ec-tag">High Growth</span>
+        <div class="ec-icon">👁️</div>
+        <h3 class="ec-card-title"><a href="computervisionengineer.html" class="career-link">Computer Vision Engineer</a></h3>
+        <p class="ec-card-desc">
+            Build systems that can interpret and analyze visual data
+        </p>
+        <h4 class="ec-salary">₹10-22 LPA</h4>
+        <div class="ec-skills">
+            <span>Deep Learning</span>
+            <span>Python</span>
+            <span>Image Processing</span>
+        </div>
+
+    </div>  <!-- DO NOT close before second row -->
+    
+
+</section>
+<!-- border -->
+
+<section class="ec-stats-section">
+    <div class="ec-stats-container" >
+
+        <div class="ec-stat-box">
+            <h2>85%</h2>
+            <p>Companies Prefer Skilled Candidates</p>
+        </div>
+
+        <div class="ec-stat-box">
+            <h2>15%</h2>
+            <p>Students Choose Emerging Fields</p>
+        </div>
+
+        <div class="ec-stat-box">
+            <h2>60%</h2>
+            <p>Jobs Require Digital Skills</p>
+        </div>
+
+        <div class="ec-stat-box">
+            <h2>4/10</h2>
+            <p>Students Know About Career Options</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- solution portion -->
+<div class="solution-section" id="solution" style="margin-top: 120px; margin-bottom: 75px;">
+
+    <h1 class="solution-title"><a href="solution.html">Your Path to Emerging Careers</a></h1>
+    <p class="solution-subtitle">
+        Simple steps to discover and prepare for new opportunities
+    </p>
+
+    <div class="steps-container">
+
+        <div class="step">
+            <div class="step-number">01</div>
+            <h3><a href="solution.html#Discover New Careers">Discover New Careers</a></h3>
+            <p>Learn about high-growth fields and what they actually involve</p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">02</div>
+            <h3><a href="solution.html#Identify Required Skills">Identify Required Skills</a></h3>
+            <p>See exactly what technical and soft skills you need to learn</p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">03</div>
+            <h3><a href="solution.html#Find Learning Resources">Find Learning Resources</a></h3>
+            <p>Get curated list of courses, certifications, and projects</p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">04</div>
+            <h3><a href="solution.html#Connect with Professionals">Connect with Professionals</a></h3>
+            <p>Learn from people already working in these fields</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- about portion -->
+   <div class=" about-container " id="about">
+        <div class=" about-card" style="margin: 90px;">
+            <h1>Start Your Career Discovery Journey</h1>
+            <p>Get personalized guidance based on your interests and skills</p>
+            <button class=" about-btn">Explore Career Paths</button>
+        </div>
+    </div>
+    <!-- chatbox -->
+
+
+
+
+
+
+<!-- part of footer -->
+
+    <footer class="footer">
+
+    <h2>🔎 Emerging Careers</h2>
+    <p>Helping students discover and prepare for emerging careers</p>
+
+    <div class="footer-links">
+        <div>
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Paths</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Resources</h3>
+            <ul>
+                <li><a href="#">Career Guide</a></li>
+                <li><a href="#">Skill Assessment</a></li>
+                <li><a href="#">Blog</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="social-icons">
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Career Awareness. Made for students, by students.
+    </div>
+
+</footer>
+
+
+</body>
+</html>
+

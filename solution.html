@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Bar</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background-color: #ffffff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links li {
+            display: inline;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #2563eb;
+        }
+
+        .btn {
+            background-color: #2563eb;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+        /* footer */
+       .footer {
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    color: #fff;
+    padding: 60px 20px 30px;
+    text-align: center;
+}
+
+.footer h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #cbd5e1;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+}
+
+/* Footer Links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.footer-links div h3 {
+    margin-bottom: 15px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+    text-decoration: none;
+    color: #cbd5e1;
+    transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+    color: #3b82f6;
+}
+
+/* Social Icons */
+.social-icons {
+    margin-bottom: 30px;
+}
+
+.social-icons a {
+    margin: 0 15px;
+    font-size: 22px;
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #3b82f6;
+    transform: scale(1.2);
+}
+
+/* Bottom Line */
+.footer-bottom {
+    border-top: 1px solid #334155;
+    padding-top: 15px;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-links {
+        gap: 40px;
+    }
+}
+.toti-slider-wrapper {
+    position: relative;
+    width: 99vw;
+    height: 620px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    background: #ccc;
+}
+
+.toti-slider-wrapper img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%; /* image fills container height */
+    background-size: 75%; /* crop nicely */
+    display: block;
+    /* fits the whole image without cropping */
+    object-position: center;   /* keeps center focused */
+    opacity: 0;
+    transform: translateX(100%);
+    transition: opacity 1s ease-in-out, transform 1s ease-in-out;
+    
+}
+
+.toti-slider-wrapper img.toti-active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+  /* image detail */
+   .utopi-container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 1200px;
+    margin: 100px auto 50px auto; /* 100px from top, 50px bottom */
+    height: 400px; /* fixed height */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    background-color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.utopi-img-side {
+    flex: 1;
+    min-width: 300px;
+    height: 100%; /* ensure it fills the container height */
+}
+
+.utopi-img-side img {
+    width: 100%;
+    height: 100%; /* image fills container height */
+    object-fit: cover; /* crop nicely */
+    display: block;
+}
+
+.utopi-text-side {
+    flex: 1;
+    min-width: 300px;
+    height: 100%;
+    padding: 20px; /* smaller padding so top doesn't take too much space */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertically center text */
+    align-items: flex-start; /* keep text aligned to left */
+    box-sizing: border-box; /* ensures padding is included in height */
+}
+
+.utopi-text-side h2 {
+    font-size: 2rem;
+    margin: 0 0 10px 0; /* less margin at top */
+    color: #222;
+}
+
+.utopi-text-side p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+    margin: 0; /* remove extra margins */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .utopi-container {
+        flex-direction: column;
+        height: auto; /* let height adjust for stacked layout */
+    }
+
+    .utopi-img-side,
+    .utopi-text-side {
+        height: auto; /* let them adjust naturally */
+    }
+
+    .utopi-text-side {
+        padding: 20px;
+    }
+}
+
+
+ 
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🔎 Emerging Careers</div>
+
+        <ul class="nav-links">
+            <li><a href="home.html#home">Home</a></li>
+            <li><a href="home.html#PROBLEM1">The Problem</a></li>
+            <li><a href="home.html#careers">Careers</a></li>
+            <li><a href="home.html#solution">Solution</a></li>
+            <li><a href="home.html#about">About</a></li>
+        </ul>
+
+        <a href="home.html#solution" class="btn">Get Started</a>
+    </nav>
+    <!-- slides -->
+ <div class="toti-slider-wrapper">
+   <img src="https://www.shutterstock.com/image-vector/student-sits-on-word-education-600nw-2654610629.jpg" class="toti-active"  style="background-size: 60%;">
+  <img src="https://static.vecteezy.com/system/resources/previews/007/909/111/non_2x/woman-and-man-characters-putting-light-bulb-books-and-gear-into-human-head-to-improve-work-skills-concept-of-up-skill-learning-new-skills-to-improve-job-flat-cartoon-illustration-vector.jpg" style="background-size: 40%;">
+  <img src="https://img.freepik.com/premium-photo/photo-portrait-cute-school-little-children-kids-are-reading-books-learning-nature_763111-133939.jpg?semt=ais_incoming&w=740&q=80" style="background-size: 30%;">
+  <img src="https://previews.123rf.com/images/aurielaki/aurielaki1801/aurielaki180100076/94401480-different-workmen-and-professional-employers-cartoon-characters.jpg" style="background-size: 40%;">
+</div>
+
+<script>
+const totiSliderImages = document.querySelectorAll('.toti-slider-wrapper img');
+let totiIndex = 0;
+
+function totiSlideNext() {
+    totiSliderImages[totiIndex].classList.remove('toti-active');
+    totiIndex = (totiIndex + 1) % totiSliderImages.length;
+    totiSliderImages[totiIndex].classList.add('toti-active');
+}
+
+setInterval(totiSlideNext, 3000);
+</script>
+<!-- image detail -->
+  <div class="utopi-container" id="Discover New Careers" style="height: 400px; padding-bottom: 80px; padding-top: 90px;">
+  <div class="utopi-img-side">
+    <img src="https://thumbs.dreamstime.com/b/student-chooses-profession-thoughtful-girl-book-finding-job-direction-life-future-career-graduate-dreams-planning-439968682.jpg" alt="Scenic view">
+  </div>
+  <div class="utopi-text-side">
+    <h2>Discover New Careers</h2>
+    <p>
+     Discover New Careers helps individuals explore different career paths based on their interests, skills, and goals. It opens opportunities to learn about emerging fields and make informed decisions about the future. This process encourages growth, adaptability, and better career planning.
+    </p>
+  </div>
+</div>
+
+<!-- Second Container: Text left, Image right -->
+<div class="utopi-container utopi-container-reverse" id="Identify Required Skills" style="height: 400px; padding-bottom: 80px; padding-top: 90px;">
+  <div class="utopi-text-side">
+
+    <h2>Identify Required Skills</h2>
+    <p>Identify Required Skills means understanding the abilities and knowledge needed for a specific career or goal. It helps you focus on what to learn and improve to succeed. This step guides your preparation and increases your chances of achieving your desired path.</p>
+  </div>
+  <div class="utopi-img-side">
+    <img src="https://thumbs.dreamstime.com/b/skill-development-vector-concept-web-banner-website-page-illustration-tiny-people-putting-books-light-bulb-big-man-144566744.jpg" alt="Education image">
+  </div>
+</div>
+<!-- First Container: Image left, Text right -->
+<div class="utopi-container" id="Find Learning Resources" style="height: 400px; padding-bottom: 80px; padding-top: 90px;">
+  <div class="utopi-img-side" style="background-size: 60%;">
+    <img src="https://img.freepik.com/free-vector/online-education-concept_1284-4474.jpg" alt="Scenic view">
+  </div>
+  <div class="utopi-text-side">
+    <h2>Find Learning Resources</h2>
+   <p>Find Learning Resources means searching for useful materials like books, online courses, videos, and tutorials to build your knowledge and skills. It helps you learn in a structured and effective way. Choosing the right resources makes your learning faster and more meaningful</p>
+  </div>
+</div>
+<!-- Second Container: Text left, Image right -->
+<div class="utopi-container utopi-container-reverse" id="Connect with Professionals" style="height: 400px; padding-bottom: 80px; padding-top: 90px;">
+  <div class="utopi-text-side">
+    <h2>Connect with Professionals</h2>
+    <p>Connect with Professionals means building relationships with people who are experienced in your field of interest. It helps you gain guidance, insights, and real-world knowledge. Networking can also open doors to opportunities like internships, jobs, and mentorship
+     </p></div>
+  <div class="utopi-img-side" style="background-size: 60%;">
+    <img src="https://img.freepik.com/premium-vector/business-people-team-connection-corporate-vector-concept_269655-80396.jpg?semt=ais_incoming&w=740&q=80" alt="Education image">
+  </div>
+</div>
+  
+    <!-- part of footer -->
+
+    <footer class="footer">
+
+    <h2>🔎 Emerging Careers</h2>
+    <p>Helping students discover and prepare for emerging careers</p>
+
+    <div class="footer-links">
+        <div>
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Paths</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Resources</h3>
+            <ul>
+                <li><a href="#">Career Guide</a></li>
+                <li><a href="#">Skill Assessment</a></li>
+                <li><a href="#">Blog</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="social-icons">
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Career Awareness. Made for students, by students.
+    </div>
+
+</footer>
+
+
+
+
+</body>
+</html>
